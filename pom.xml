@@ -116,6 +116,17 @@
   </modules>
   <repositories>
     <repository>
+      <id>kkkkong-maven</id>
+      <name>Kong Maven Repository</name>
+      <url>https://kkkkong.github.io/seasar2/maven2</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+    <repository>
       <id>maven.seasar.org</id>
       <name>The Seasar Foundation Maven2 Repository</name>
       <url>https://maven.seasar.org/maven2</url>
